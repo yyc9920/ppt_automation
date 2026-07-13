@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.DS_Store
+ppt/
+result/
+post_*.png
+.omc/
+.playwright-mcp/
+.work/
+.claude/skills/
